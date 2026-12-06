@@ -76570,6 +76570,3036 @@
     "set_id": 259
   },
   {
+    "id": "01a231e4-294c-7000-9995-bc75f8e2cac4",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following diagnostic procedures is classified as a serological test technique based on antigen-antibody interactions?",
+    "options": [
+      "Agglutination",
+      "Complement fixation",
+      "Enzyme-Linked Immunosorbent Assay (ELISA)",
+      "All of the above"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Serological test methods include precipitation, agglutination, neutralization, complement fixation, immunofluorescence, RIA, ELISA, and Western blotting.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7001-842d-1cb0233d59e7",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Affinity in antigen-antibody interactions is defined as:",
+    "options": [
+      "The cumulative binding strength of all antibody-epitope pairs",
+      "The strength of binding between a single antigenic determinant and a single combining site on the antibody",
+      "The degree of cross-reactivity between non-identical antigens",
+      "The rate of diffusion of antibodies through an agar matrix"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Affinity measures the binding strength between a single epitope and a single antibody combining site or paratope.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7002-95a7-19094f65357f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following statements is TRUE regarding antibody-antigen interaction?",
+    "options": [
+      "Avidity is usually higher for IgM than IgG",
+      "Avidity results from a single epitope-antibody interaction",
+      "Affinity involves multiple binding sites",
+      "Affinity and avidity mean the same thing"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Avidity represents the cumulative binding strength of multivalent interactions, which is higher for pentameric IgM than IgG.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7003-95bc-23eb1386797c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Soluble antigens interact with specific antibodies to form a visible lattice precipitate most effectively during the:",
+    "options": [
+      "Zone of antibody excess",
+      "Zone of equivalence",
+      "Zone of antigen excess",
+      "Postzone phenomenon"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Precipitation occurs optimally when antigen and antibody are present in optimal proportions at the zone of equivalence.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7004-aacb-89aace1b88af",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "All of the following statements regarding antigen-antibody interactions are true, EXCEPT:",
+    "options": [
+      "IgG compared to IgM has high affinity and low avidity",
+      "In indirect immunofluorescence, two antibodies are used",
+      "The plot of precipitation consists of 2 phases, prozone and postzone",
+      "Affinity is the strength of single binding between epitope and paratope"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "The precipitation curve consists of three distinct zones: prozone, equivalence, and postzone.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7005-9dd0-77f4962b1fd1",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the postzone phenomenon of a precipitation reaction:",
+    "options": [
+      "Antigen is present in deficit",
+      "Antibody is in excess",
+      "Antigen is in excess",
+      "Optimal lattice formation occurs"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "The postzone phenomenon occurs specifically in the zone of antigen excess.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7006-bbce-d1e8b1660c4c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Polyclonal antisera are preferred over monoclonal antibodies in precipitin tests because:",
+    "options": [
+      "Monoclonal antibodies are too expensive for laboratory use",
+      "Polyclonal antibodies can bind to multiple epitopes, facilitating lattice formation",
+      "Monoclonal antibodies cause non-specific cross-reactivity in gel",
+      "Polyclonal antibodies only react in liquid solutions"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Polyclonal antibodies recognize multiple epitopes on the antigen, making lattice formation and precipitin bands much more likely.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7007-b308-3d0ae76a9515",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In Single Radial Immunodiffusion (Mancini method), how is the specific antibody introduced into the system?",
+    "options": [
+      "Placed in a central well cut in the gel",
+      "Incorporated uniformly into the agar gel before pouring",
+      "Added after the antigen diffuses completely",
+      "Tagged with a fluorescent dye on the surface"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "In Single Radial Immunodiffusion, antibody is uniformly incorporated into the agar matrix before pouring the plate.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7008-bf42-274ca43f141f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Single Radial Immunodiffusion is utilized in clinical laboratories for:",
+    "options": [
+      "Qualitative identification of bacterial flagella",
+      "Quantitative estimation of serum proteins such as complements and immunoglobulins",
+      "Rapid screening of viral DNA sequences",
+      "Differential staining of Gram-negative cell walls"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Single Radial Immunodiffusion allows quantitative estimation of serum proteins including complements C3 and C4, and immunoglobulins IgG, IgM, and IgA.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7009-9983-54e156a20748",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Double immunodiffusion test is used for comparison of different antigens, that could show all the following, EXCEPT:",
+    "options": [
+      "Partially identical",
+      "Cross reactivity",
+      "Identical",
+      "Non identical"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Ouchterlony double immunodiffusion compares antigens to determine if they are identical, partially identical, or non-identical.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-700a-aa6d-e829557ba207",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In double immunodiffusion, when two different antigens share a common epitope and react with a polyclonal antiserum, the resulting precipitin line forms:",
+    "options": [
+      "A continuous smooth arc of identity",
+      "Crossed lines with a double spur",
+      "A fusion line with a single spur indicating partial identity",
+      "No precipitin band due to complete inhibition"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Shared epitopes between antigens yield a line of partial identity characterized by a single spur formation.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-700b-ae8e-b2afec12a354",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which statement correctly compares direct and indirect immunofluorescence techniques?",
+    "options": [
+      "Direct immunofluorescence uses two antibodies and is more sensitive",
+      "Indirect immunofluorescence uses a labeled primary antibody only",
+      "Direct immunofluorescence uses one labeled antibody, while indirect uses an unlabeled primary and labeled secondary antibody",
+      "Both methods require complement fixation"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Direct immunofluorescence utilizes a single fluorophore-labeled antibody, whereas indirect immunofluorescence uses an unlabeled primary antibody followed by a labeled secondary antibody.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-700c-bb2b-df85ebae8df3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In Indirect ELISA or indirect immunofluorescence assay, the fluorophore or enzyme tag is attached to the:",
+    "options": [
+      "Target cellular antigen directly",
+      "Unlabeled primary antibody",
+      "Secondary antibody targeting the primary antibody",
+      "Blocking buffer solution"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "In indirect assays, the indicator tag is conjugated to the secondary antibody that recognizes the primary antibody.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-700d-a291-a3dfdc017e68",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The Complement Fixation Test (CFT) operates on the principle that:",
+    "options": [
+      "Free antigens directly destroy complement proteins",
+      "Ag-Ab complexes fix complement",
+      "Unbound complement activates primary antibodies",
+      "Red blood cells absorb complement without antibodies"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "CFT is based on the consumption and fixation of complement by antigen-antibody immune complexes.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-700e-bf45-2509226a0203",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "An important step before performing Complement Fixation Test (CFT) is to heat patient's serum at:",
+    "options": [
+      "66°C for 40 minutes",
+      "56°C for 30 minutes",
+      "46°C for 20 minutes",
+      "36°C for 10 minutes"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Heating patient serum at 56°C for 30 minutes inactivates endogenous patient complement prior to the assay.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-700f-b7f5-2864cfa45fbe",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The indicator stage of complement fixation test usually utilizes the following system:",
+    "options": [
+      "Sheep red blood cells (RBC) sensitized with anti-Sheep RBC Abs",
+      "Cow red blood cells (RBC) sensitized with anti-Pig RBC Abs",
+      "Camel red blood cells (RBC) sensitized with anti-Cow RBC Abs",
+      "Pig red blood cells (RBC) sensitized with anti-Camel RBC Abs"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "The CFT indicator system consists of sheep red blood cells sensitized with rabbit anti-sheep RBC antibodies.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7010-aa4d-9115fffd64a2",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the Complement Fixation Test, a positive result for specific antibodies is indicated by:",
+    "options": [
+      "Complete lysis of sensitized sheep RBCs",
+      "Agglutination of red blood cells",
+      "No hemolysis of sensitized sheep RBCs",
+      "Formation of a visible precipitin ring"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "In a positive CFT, complement is fixed by Ag-Ab complexes in the first stage, leaving no free complement to lyse SRBCs in the indicator stage.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7011-9d1e-ccc083dbfefb",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In complement fixation test, the hemolysis in all wells indicates:",
+    "options": [
+      "Negative test",
+      "Positive test",
+      "False positive test",
+      "Invalid assay"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Hemolysis indicates that complement remained free and unfixed, signifying a negative test result.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7012-9130-2ef97bbc992e",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A 4-fold rise in antibody titre in CFT between acute and convalescent sera indicates:",
+    "options": [
+      "Past resolved infection",
+      "No active immune response",
+      "Current infection",
+      "Autoimmune cross-reactivity"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "A 4-fold or greater rise in antibody titer between acute and convalescent phase sera demonstrates a current active infection.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7013-9178-583a04edd648",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is considered a major disadvantage of the Complement Fixation Test compared to ELISA?",
+    "options": [
+      "Requires expensive automated machinery",
+      "It is time-consuming, labor-intensive, and less sensitive",
+      "Cannot be performed on patient serum samples",
+      "Utilizes hazardous radioactive isotopes"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "CFT is labor-intensive, time-consuming, less sensitive, and prone to non-specific cross-reactivity.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7014-a619-b3526dc519af",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The enzyme commonly used in ELISA is:",
+    "options": [
+      "Horseradish peroxidase (HRP)",
+      "Trypsin",
+      "Lipase",
+      "Amylase"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Horseradish peroxidase (HRP) and alkaline phosphatase are standard enzymes utilized in ELISA assays.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7015-9d07-2f205aa8e546",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In ELISA, the colour seen in the wells was produced after adding:",
+    "options": [
+      "Stop Solution",
+      "Enzyme",
+      "Substrate",
+      "Washing Solution"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "The conjugated enzyme acts on the added substrate to produce a colored reaction product.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7016-8c6c-0ce71cc49a86",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In ELISA protocols, the enzymatic color reaction is terminated by adding sulfuric acid (H2SO4) stop solution, which turns the complex color to:",
+    "options": [
+      "Blue",
+      "Pink",
+      "Yellow",
+      "Green"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Sulfuric acid stop solution halts the enzymatic reaction and changes the color to yellow.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7017-a617-c8eaeac917fc",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "ELISA diagnostic kits are widely used for all the following clinical applications, EXCEPT:",
+    "options": [
+      "Viral screening of donated blood for HIV, HCV, and HBV",
+      "Measuring hormone levels such as HCG, TSH, and LH",
+      "Direct microscopic visualization of bacterial motility",
+      "Detecting autoantibodies and potential food allergens"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "ELISA is a molecular serological assay used for detecting antigens, antibodies, hormones, and toxins.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7018-b7d5-7bd8356c0344",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following ELISA formats is classified as a non-competitive ELISA?",
+    "options": [
+      "Direct ELISA",
+      "Indirect ELISA",
+      "Sandwich ELISA",
+      "All of the above"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Non-competitive ELISA formats include Direct, Indirect, and Sandwich ELISA.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-7019-9d27-5e03dfae0565",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In a standard Direct ELISA procedure:",
+    "options": [
+      "Antigen is immobilized on a solid support and detected directly by an enzyme-conjugated primary antibody",
+      "Unlabeled primary antibody binds antigen followed by a labeled secondary antibody",
+      "Capture antibody is coated on the plate to trap fluid antigens",
+      "Free antigen competes with labeled antigen for antibody binding sites"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Direct ELISA involves immobilized antigen directly bound by an enzyme-linked primary antibody.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-701a-8c29-1f956dfa3731",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In Indirect ELISA, the fluorophore/enzyme is attached to the:",
+    "options": [
+      "Primary antibody",
+      "Secondary antibody",
+      "Antigen",
+      "Blocking buffer"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "In Indirect ELISA, the primary antibody binds the antigen, and the enzyme-linked secondary antibody binds the primary antibody.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-701b-b709-c3e7bf4b27d3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which type of ELISA, an antigen was bound between two antibodies, a primary antibody coating the wells and a secondary enzyme conjugated antibody?",
+    "options": [
+      "Direct ELISA",
+      "Competitive ELISA",
+      "Indirect ELISA",
+      "Sandwich ELISA"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "In Sandwich ELISA, the antigen is bound between a capture antibody coating the well and a secondary detection antibody.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-701c-ae21-5f9fa9cf0cf6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Western blot (protein immunoblot) is an analytical technique used to detect:",
+    "options": [
+      "Specific DNA restriction fragments",
+      "Specific RNA transcripts and gene expression",
+      "Specific proteins in a sample",
+      "Intact bacterial cell wall peptidoglycans"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Western blot detects specific proteins, Southern blot detects DNA, and Northern blot detects RNA.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e4-294c-701d-9546-d478f03f7e6c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Southern Blotting and Northern Blotting techniques are designed to detect which target molecules, respectively?",
+    "options": [
+      "Proteins and DNA",
+      "DNA sequences and RNA transcripts",
+      "RNA transcripts and DNA sequences",
+      "Antibodies and Antigens"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:56:06.413193+00:00",
+    "explanation": "Southern blot detects specific DNA sequences, while Northern blot detects RNA transcripts.",
+    "set_id": 260
+  },
+  {
+    "id": "01a231e5-c6a6-7000-9d02-3ca2f44a57bc",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the primary purpose of bacterial culture media in a laboratory setting?",
+    "options": [
+      "To stain bacterial cell walls for microscopic visualization",
+      "To provide a solution or suspension of nutrients for in vitro survival and proliferation of microorganisms",
+      "To measure the physical speed of bacterial flagella movement",
+      "To sterilize surgical instruments using chemical agents"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Culture media consist of a solution or suspension of nutrients required for the in vitro survival and proliferation of microorganisms.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7001-ae86-4722ec583712",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is considered a primary nutritional requirement included in culture media?",
+    "options": [
+      "Carbon, nitrogen, minerals, and growth factors",
+      "High concentrations of toxic heavy metals only",
+      "Pure distilled water without any organic compounds",
+      "Acidic solutions to destroy cell membranes"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Nutritional requirements in culture media include sources of carbon, nitrogen, electrolytes, minerals, inorganic salts, and growth factors.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7002-95b6-13388bb8a06c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In culture media composition, energy sources are primarily provided through:",
+    "options": [
+      "Phosphate and acetate buffers",
+      "Silica gel and alginate",
+      "Carbohydrates or protein derivatives",
+      "Phenol red and neutral red"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Energy sources in bacterial culture media are provided through carbohydrates or protein derivatives.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7003-997b-d3d8dabc3b6a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Stability of a culture medium is maintained via optimal osmotic pressure and:",
+    "options": [
+      "High temperature above 100°C",
+      "Optimal pH levels, often neutral",
+      "High concentration of bile salts",
+      "Continuous exposure to ultraviolet light"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Stability of culture media is maintained via optimal pH levels (often neutral) and osmotic pressure.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7004-9de1-2953bdac5ee6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following components serves as the primary source of amino-nitrogen in culture media?",
+    "options": [
+      "Agar and gelatin",
+      "Peptone, protein hydrolysate, extract, or infusion",
+      "Sugar and carbohydrates",
+      "Phenol red and bromothymol blue"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Peptone, protein hydrolysate, extracts, and infusions act as sources of amino-nitrogen.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7005-9146-7caf41ebdc30",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which growth factor is added to culture media to supply nicotinamide adenine dinucleotide (Factor V)?",
+    "options": [
+      "NAD or yeast extract",
+      "Silica gel",
+      "Sodium chloride",
+      "Sodium selenite"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Blood, serum, yeast extract, vitamins, and NAD serve as vital growth factors.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7006-8894-88318493ebda",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In culture media, phosphate, acetate, and citrate are categorized as:",
+    "options": [
+      "Gelling agents",
+      "Salt buffers",
+      "Indicator dyes",
+      "Selective agents"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Phosphate, acetate, and citrate function as salt buffers in media composition.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7007-bf90-ff5ff8ae316e",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is commonly used as a gelling agent to solidify liquid media?",
+    "options": [
+      "Peptone",
+      "Phenol red",
+      "Agar",
+      "Bile salt"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Agar, gelatin, alginate, and silica gel serve as gelling agents for solidifying culture media.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7008-b73a-2bd499fe6ad5",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Culture media are classified based on their physical form into:",
+    "options": [
+      "Simple, selective, and differential media",
+      "Liquid, solid, and semi-solid media",
+      "Enriched, enrichment, and transport media",
+      "Acidic, neutral, and alkaline media"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Media classification based on physical form divides them into liquid, solid, and semi-solid media.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7009-bb95-225731ae61f5",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is an example of a liquid culture medium (broth)?",
+    "options": [
+      "Nutrient agar",
+      "Blood agar",
+      "Peptone water",
+      "MacConkey agar"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Peptone water, nutrient broth, phenol red, and carbohydrate broth are liquid media.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-700a-809b-077b9558047b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Solid media are prepared by adding a solidifying agent such as agar, which is a cell wall polysaccharide derived from:",
+    "options": [
+      "Green plants",
+      "Red algae",
+      "Fungal cell walls",
+      "Synthetic polymers"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Agar is a cell wall polysaccharide derived from red algae.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-700b-9d4b-1904f3a82bf2",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What happens to agar when it is heated and then cooled?",
+    "options": [
+      "It evaporates at room temperature",
+      "It melts when heated and hardens when cooled below 40°C",
+      "It remains liquid at all temperatures",
+      "It decomposes instantly upon heating"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Like gelatin, agar melts when heated and hardens when cooled below 40°C.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-700c-9153-42654108fc98",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the main advantage of using solid culture media compared to liquid media?",
+    "options": [
+      "It allows the user to see differences in bacterial species through colony morphology",
+      "It prevents all bacterial growth",
+      "It changes color without bacterial growth",
+      "It eliminates the need for incubation"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Solid media allow users to differentiate bacterial species based on distinct visual characteristics of resulting colonies.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-700d-b33d-29ffc6da6bf6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the approximate concentration of agar in semi-solid media used for motility testing?",
+    "options": [
+      "1.5% - 2.0%",
+      "0.3% - 0.5%",
+      "5% - 10%",
+      "0.01% - 0.05%"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Semi-solid media contain approximately 0.3% to 0.5% agar.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-700e-88ab-342b1c808a50",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which observation in semi-solid media MOST strongly indicates a negative motility test?",
+    "options": [
+      "Surface swarming across agar plate",
+      "Growth strictly confined to the stab line",
+      "Diffuse cloudy growth throughout medium",
+      "Rapid turbidity after incubation"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Non-motile bacteria remain strictly along the stab line, whereas motile bacteria migrate throughout the gel.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-700f-bb32-fdef7e1363b4",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which type of culture media is designed to support the growth of a wide range of non-fastidious microorganisms?",
+    "options": [
+      "Differential media",
+      "Selective media",
+      "Enriched media",
+      "Basal media"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Simple (basal) media support the growth of non-fastidious bacteria for general isolation and cultivation.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7010-a262-c3256027c84d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is an example of a general purpose (basal) medium?",
+    "options": [
+      "MacConkey agar",
+      "Selenite F broth",
+      "Mannitol salt agar",
+      "Nutrient agar"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Nutrient agar, nutrient broth, and peptone water are classic basal (simple) culture media.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7011-a613-fdbe20d0b778",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Nutrient agar consists of which basic components?",
+    "options": [
+      "Peptone, beef extract, NaCl, distilled water, and agar",
+      "Whole egg, malachite green, and glycerol",
+      "Blood, serum, and chocolate",
+      "Bile salts, crystal violet, and neutral red"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Nutrient agar contains peptone, beef extract, sodium chloride (NaCl), water, and agar with pH adjusted to ~7.4.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7012-8439-f51c796f5cca",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following applications is suitable for nutrient agar?",
+    "options": [
+      "Culturing fastidious anaerobic pathogens",
+      "Sub-culturing, studying colony morphology, and isolation from environmental samples",
+      "Selective isolation of Mycobacterium tuberculosis",
+      "Differentiation of hemolysis patterns"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Nutrient agar applications include sub-culturing, colony morphology studies, and isolation from environmental samples.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7013-88e8-437619e099df",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the primary function of a selective culture medium in diagnostic microbiology?",
+    "options": [
+      "To provide rich nutrients for fastidious organisms",
+      "To maintain the viability of the specimen during transit",
+      "To inhibit the growth of unwanted commensal or contaminating organisms while allowing the target pathogen to grow",
+      "To distinguish between organisms based on their metabolic byproducts"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Selective media inhibit unwanted bacterial species while promoting the growth of targeted bacterial species.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7014-aa95-aacc1962a7d4",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the primary function of bile salts in MacConkey agar?",
+    "options": [
+      "To serve as a source of energy for Gram-negative bacteria",
+      "To inhibit the growth of Gram-positive bacteria",
+      "To stabilize the osmotic pressure of the medium",
+      "To act as a pH indicator for lactose fermentation"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Bile salts and crystal violet in MacConkey agar inhibit Gram-positive and non-enteric organisms.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7015-b365-d61410cc8ad6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The PH indicator used in MacConkey's agar is:",
+    "options": [
+      "Malachite green",
+      "Methylene blue",
+      "Neutral red",
+      "Bromothymol blue"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Neutral red serves as the pH indicator in MacConkey agar, turning pink/red during lactose fermentation.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7016-aa1c-6e75c6f62286",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "On MacConkey agar, lactose-fermenting bacteria such as Escherichia coli produce colonies that appear:",
+    "options": [
+      "Colorless and transparent",
+      "Pink or red",
+      "Green with a metallic sheen",
+      "Black"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Lactose fermenters (E. coli, Klebsiella) produce pink/red colonies on MacConkey agar.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7017-bbb6-97dc5c253123",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "All the following ingredients found in MacConkey agar, EXCEPT:",
+    "options": [
+      "Glucose",
+      "PH indicator",
+      "Bile salt",
+      "Crystal violet"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "MacConkey agar contains peptone, lactose, bile salts, crystal violet, NaCl, and neutral red, but does not contain glucose.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7018-bf8e-76fa591e1ae5",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Why is cysteine lactose electrolyte deficient (CLED) medium specifically chosen for the isolation of urinary tract pathogens?",
+    "options": [
+      "It is highly selective against all Gram-negative bacteria",
+      "It provides the high protein content needed for Corynebacterium",
+      "It prevents the swarming of Proteus species",
+      "It uses malachite green to inhibit contaminating skin flora"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "CLED medium is electrolyte-deficient, which specifically inhibits the swarming movement of Proteus species in urine cultures.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7019-884d-9bed655f5d0f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which pH indicator and carbohydrate source are present in CLED medium to differentiate lactose fermenters?",
+    "options": [
+      "Neutral red and glucose",
+      "Bromothymol blue and lactose",
+      "Phenol red and sucrose",
+      "Malachite green and maltose"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "CLED agar uses lactose for fermentation and bromothymol blue as the differential pH indicator.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-701a-996b-1dfdd75ba22d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "On CLED medium, lactose-fermenting urinary pathogens (such as E. coli) form colonies of which color?",
+    "options": [
+      "Green/blue",
+      "Yellow",
+      "Black",
+      "Colorless"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Lactose-fermenting colonies appear yellow on CLED medium, while non-lactose fermenters appear green/blue.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-701b-993e-cef13ad47372",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Salmonella-Shigella (SS) agar contains high concentrations of bile salts, brilliant green, and sodium citrate to inhibit:",
+    "options": [
+      "Gram-positive organisms and most coliforms",
+      "Mycobacteria species",
+      "Anaerobic spore-formers",
+      "Viruses and fungi"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "High concentrations of bile salts, brilliant green, and sodium citrate in SS agar suppress Gram-positives and coliforms.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-701c-b729-682d46646b3d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "On Salmonella-Shigella (SS) agar, Salmonella colonies appear colorless with black centers due to the detection of:",
+    "options": [
+      "Lactose fermentation",
+      "Hydrogen sulfide (H2S) production",
+      "Urea hydrolysis",
+      "Indole production"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Sodium thiosulfate and ferric citrate in SS agar detect H2S production, yielding black-centered Salmonella colonies.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-701d-884f-e1c9dbf66d88",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Lowenstein-Jensen medium is a specialized selective medium used exclusively for the isolation of which clinically important pathogen?",
+    "options": [
+      "Clostridium difficile",
+      "Streptococcus pneumoniae",
+      "Mycobacterium tuberculosis",
+      "Neisseria gonorrhoeae"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Lowenstein-Jensen (LJ) medium is an egg-based selective medium used for isolating Mycobacterium species, especially M. tuberculosis.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-701e-b3c5-545746146a27",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the role of malachite green in Lowenstein-Jensen (LJ) medium?",
+    "options": [
+      "To stimulate the growth of fastidious streptococci",
+      "To serve as a pH indicator for sugar fermentation",
+      "To act as a selective dye that inhibits contaminating bacteria",
+      "To neutralize toxic fatty acids"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Malachite green acts as a selective dye in LJ medium to suppress contaminating non-mycobacterial organisms.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-701f-99cc-104d98a73f76",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In Lowenstein-Jensen medium, potato flour is added to:",
+    "options": [
+      "Act as a gelling agent",
+      "Neutralize toxic metabolites",
+      "Provide hemoglobin",
+      "Color the medium red"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Potato flour in LJ medium serves as a starch source that neutralizes toxic metabolites.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7020-9dcb-15ec0ee4b13a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Loeffler's serum medium is a specialized enriched solid medium primarily used for the cultivation of:",
+    "options": [
+      "Corynebacterium diphtheriae",
+      "Escherichia coli",
+      "Vibrio cholerae",
+      "Staphylococcus aureus"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Loeffler's serum medium consists of serum, meat infusion, and dextrose, specifically supporting Corynebacterium diphtheriae growth.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7021-8c13-598e75eb6936",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following media is highly selective for Vibrio cholerae due to its alkaline pH (8.6)?",
+    "options": [
+      "Thiosulfate-Citrate-Bile-Sucrose (TCBS) agar",
+      "MacConkey agar",
+      "Sabouraud dextrose agar",
+      "Blood agar"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "TCBS agar has an alkaline pH (8.6) and ox-bile/cholates to selectively cultivate Vibrio cholerae.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7022-ae17-099d1052bc04",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "On TCBS agar, Vibrio cholerae colonies appear yellow because the organism ferments:",
+    "options": [
+      "Lactose",
+      "Sucrose",
+      "Glucose",
+      "Maltose"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "V. cholerae ferments sucrose on TCBS, resulting in large yellow colonies.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7023-9dc7-d499f516ec1c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Enriched media are typically solid media supplemented with blood, serum, or egg yolk to support the growth of:",
+    "options": [
+      "Non-fastidious saprophytes",
+      "Fastidious microorganisms",
+      "Obligate intestinal viruses",
+      "Spore-forming fungi"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Enriched media provide extra nutrient supplements to support fastidious organisms with complex requirements.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7024-aa56-23f94fb0d608",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the typical concentration of sterile defibrinated blood added to nutrient agar to prepare Blood Agar?",
+    "options": [
+      "1 - 2%",
+      "5 - 10%",
+      "20 - 30%",
+      "50%"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Blood agar is supplemented with 5-10% sterile defibrinated sheep or horse blood.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7025-aefd-d8c48befde5c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "An organism shows alpha-hemolysis on Blood Agar. This phenomenon is best described as:",
+    "options": [
+      "The production of a yellow precipitate on the agar surface",
+      "Partial or incomplete lysis, resulting in a greenish discoloration",
+      "Complete clearing of the area around the colony",
+      "No change in the medium"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Alpha (α) hemolysis is partial or incomplete RBC lysis resulting in a greenish halo around colonies (e.g., S. pneumoniae).",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7026-95fe-0eafcecc055f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Complete clearing and lysis of red blood cells around a bacterial colony on blood agar is termed:",
+    "options": [
+      "Alpha-hemolysis",
+      "Beta-hemolysis",
+      "Gamma-hemolysis",
+      "Delta-hemolysis"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Beta (β) hemolysis is defined as complete clearing and lysis of blood surrounding colonies (e.g., S. pyogenes).",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7027-bf68-d6d14ca37ce8",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Gamma-hemolysis on blood agar indicates:",
+    "options": [
+      "Complete clearing of red blood cells",
+      "Partial greenish hemolysis",
+      "No hemolysis of red blood cells",
+      "Formation of gas bubbles"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Gamma (γ) hemolysis indicates the absence of hemolytic activity on red blood cells (e.g., Enterococcus faecalis).",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7028-aabf-c4a311bc04ec",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "One of the following is considered as enriched and differential media:",
+    "options": [
+      "Blood agar",
+      "Lowenstein Jensen medium",
+      "Robertson - cooked meat medium",
+      "CLED agar"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Blood agar is an enriched medium (contains blood) and a differential medium (reveals alpha, beta, and gamma hemolysis patterns).",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-7029-b316-5156ce645906",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which component of chocolate agar is released specifically when blood agar is heated to 80°C?",
+    "options": [
+      "Peptone",
+      "Bile salts",
+      "Factor V (NAD) and Factor X (Hemin)",
+      "Pigments"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Heating blood agar to 80°C lyses red blood cells, releasing Factor V (NAD) and Factor X (Hemin).",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-702a-99dc-43c98b76ac5b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Chocolate agar is an essential non-selective enriched medium required for the isolation of fastidious pathogens such as:",
+    "options": [
+      "Neisseria gonorrhoeae and Haemophilus influenzae",
+      "Escherichia coli and Salmonella enterica",
+      "Clostridium tetani and Bacillus anthracis",
+      "Staphylococcus aureus and Streptococcus pyogenes"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Chocolate agar supplies Factor V and Factor X essential for growing fastidious bacteria like Neisseria gonorrhoeae and Haemophilus influenzae.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-702b-a2e0-39139aeddab3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the main distinction between an enriched medium and an enrichment medium?",
+    "options": [
+      "Enriched medium is liquid, while enrichment medium is solid",
+      "Enriched medium is solid supplemented with blood/serum; enrichment medium is a liquid base with selective agents to boost low numbers of specific pathogens",
+      "Enriched media inhibit target pathogens, while enrichment media kill all bacteria",
+      "Both terms refer to identical simple basal media"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Enriched media are solid media supplemented with nutrients for fastidious growth; enrichment media are liquid selective bases designed to increase pathogen numbers from complex samples.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-702c-a235-c703aaab088d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A medium used for culturing anaerobic bacteria is named:",
+    "options": [
+      "Loffler's medium",
+      "Lowenstein Jensen medium",
+      "Simmon citrate medium",
+      "Robertson - cooked meat medium"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Robertson's cooked meat medium uses beef heart particles to create low-oxygen conditions for anaerobic bacteria like Clostridium.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231e5-c6a6-702d-bf7e-a65358d12c42",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Selenite F broth is classified as an enrichment broth specifically used to isolate which pathogens from stool samples?",
+    "options": [
+      "Salmonella and Shigella species",
+      "Mycobacterium tuberculosis",
+      "Corynebacterium diphtheriae",
+      "Vibrio cholerae"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T13:57:52.751852+00:00",
+    "explanation": "Selenite F broth selectively enriches Salmonella and Shigella species while suppressing coliforms and fecal streptococci.",
+    "set_id": 261
+  },
+  {
+    "id": "01a231ed-1468-7000-bb88-088c9597453b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is an essential safety rule when working in a microbiology laboratory?",
+    "options": [
+      "Wear face mask and maintain physical distance",
+      "Place unneeded books and personal items on the benchtop",
+      "Eat and drink near the Bunsen burner",
+      "Discard sharp objects in standard trash bins"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Safety guidelines require wearing a face mask, maintaining 1.5 meters distance, and keeping benchtops clear.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7001-aefa-25a605f9d055",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In a microbiology laboratory, benchtops should be kept clean and clear of unnecessary materials primarily to:",
+    "options": [
+      "Increase the room temperature",
+      "Prevent contamination and maintain proper safety protocols",
+      "Allow space for storing chemical reagents permanently",
+      "Avoid using the Bunsen burner"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Only materials needed for the experiment should be placed on benchtops to ensure safety and prevent contamination.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7002-8c12-278caf342eb1",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Handling microorganisms in the laboratory requires strict adherence to:",
+    "options": [
+      "Dry heat sterilization of all liquids",
+      "Proper aseptic technique",
+      "Chemical disinfection of culture media before use",
+      "Open exposure of cultures to ambient air"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Proper aseptic technique must always be followed when handling microorganisms.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7003-ae33-f482ac9bd356",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following activities is strictly prohibited in the microbiology laboratory to prevent hand-to-mouth contamination?",
+    "options": [
+      "Using a metal loop",
+      "Smoking, eating, or drinking",
+      "Wearing a face mask",
+      "Incubating agar plates"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "No smoking, eating, drinking, or hand-to-mouth activity is permitted in the laboratory.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7004-bf7c-1b1cd4c97a8e",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is the most essential procedure to avoid self-contamination?",
+    "options": [
+      "Washing hands with soap and water or disinfectant immediately after completing the work",
+      "Maintaining a distance of 1.5 meters from other colleagues",
+      "Not eating or drinking inside the lab",
+      "Immediate reporting of any injuries"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Washing hands with soap and water or disinfectant after finishing work is the key procedure to prevent self-contamination.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7005-ae26-bce8053c9133",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "If an injury occurs during a laboratory session, the student should immediately:",
+    "options": [
+      "Leave the laboratory without notifying anyone",
+      "Report the instructor about any injuries",
+      "Apply alcohol 70% directly to open wounds",
+      "Continue working until the session finishes"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Any injury occurring in the laboratory must be reported to the instructor immediately.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7006-a66e-1f43e2f343f5",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Sharp objects and used laboratory media must be discarded in:",
+    "options": [
+      "Open wastebaskets",
+      "Designated biohazard areas and containers",
+      "Sinks with running water",
+      "Hot air ovens"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Sharp objects and laboratory media should be disposed of in designated disposal areas.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7007-84d3-453027d0b38a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Safety protocols require cleaning benchtop surfaces before and after laboratory work using:",
+    "options": [
+      "Distilled water",
+      "A disinfectant solution",
+      "Concentrated sulfuric acid",
+      "Methylene blue stain"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Benchtops must be cleaned with a disinfectant to ensure safety and prevent contamination.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7008-a6cf-0c2694418d6f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How many lens systems are present in a standard light microscope?",
+    "options": [
+      "One system",
+      "Two systems",
+      "Three systems",
+      "Four systems"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "All light microscopes feature three lens systems: oculars, objectives, and condenser.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7009-ae7c-770ff25cee0e",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The ocular lens (eyepiece) of a standard laboratory light microscope is located at the top and typically has a magnification of:",
+    "options": [
+      "4x",
+      "10x",
+      "40x",
+      "100x"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "The ocular eyepiece usually consists of internal lenses providing 10x magnification.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-700a-aa49-2a5bfc3063f2",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "On a standard light microscope, objective lenses with magnifications of 10x, 40x, and 100x are mounted on a:",
+    "options": [
+      "Fixed stage clip",
+      "Substage condenser ring",
+      "Rotatable nosepiece",
+      "Coarse adjustment knob"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Objectives are attached to a rotatable nosepiece that allows easy switching between magnification powers.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-700b-bfe5-12b1a1c09688",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which part of the light microscope helps in collecting and focusing light rays on the specimen to be viewed?",
+    "options": [
+      "Objective lens",
+      "Eyepiece lens",
+      "Magnifying lens",
+      "Condenser lens"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "The condenser lens located beneath the stage collects and directs light from the illuminator onto the specimen slide.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-700c-808b-a0e170f7fd8f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How is the total magnification of a light microscope calculated when using a 40x objective lens and a 10x ocular lens?",
+    "options": [
+      "40x",
+      "50x",
+      "400x",
+      "4000x"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Total magnification is the product of ocular power and objective power: 10x * 40x = 400x.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-700d-9db3-704934f34e56",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What would most likely happen if immersion oil is NOT used when examining a bacterial smear with the 100x objective lens?",
+    "options": [
+      "The image will appear brighter and more magnified",
+      "The slide will become dehydrated during observation",
+      "The bacteria will not retain the stain",
+      "The resolution will decrease, resulting in a blurry image"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Immersion oil refracts light rays into the objective lens, increasing numerical aperture and resolution; omitting it causes light loss and a blurry image.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-700e-91e1-ed3b242d5b30",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Microorganisms that are isolated from the skin but are not consistently present are defined as:",
+    "options": [
+      "Resident flora",
+      "Transient flora",
+      "Pathogenic spore-formers",
+      "Fastidious flora"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Transient flora consists of non-colonizing microorganisms isolated from skin intermittently.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-700f-aa20-f56ddd6541c6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following bacterial species is considered a member of the normal resident flora of human skin?",
+    "options": [
+      "Escherichia coli",
+      "Coagulase-negative Staphylococci",
+      "Vibrio cholerae",
+      "Salmonella enterica"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Resident skin flora includes coagulase-negative Staphylococci, Diphtheroids, and Acinetobacter species.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7010-bffd-80d7091986b2",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Hand washing is specifically defined as a process designed for the:",
+    "options": [
+      "Complete sterilization of skin layers",
+      "Removal of soil and transient microorganisms from the hands",
+      "Eradication of all resident flora",
+      "Destruction of bacterial endospores only"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Hand washing physically removes dirt, soil, and transient microbes from hands.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7011-888b-7992339948c9",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the context of infection control, the fundamental difference between hand antisepsis and hand washing lies in:",
+    "options": [
+      "Hand washing only aims to remove transient microorganisms, while hand antisepsis removes resident flora",
+      "Hand antisepsis involves the removal or destruction of transient microorganisms, while hand washing focuses on the mechanical removal of soil and transient microorganisms",
+      "Hand antisepsis removes soil, while hand washing does not",
+      "Hand antisepsis is a routine non-surgical procedure, while hand washing is only used before surgical operations"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Hand washing mechanically removes soil and transient flora, while hand antisepsis inactivates or destroys transient microorganisms.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7012-b766-183f38a49c7f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Surgical hand scrub is defined as a process intended to:",
+    "options": [
+      "Remove soil only",
+      "Destroy resident flora completely without affecting transient flora",
+      "Remove or destroy transient microorganisms and reduce resident flora",
+      "Sterilize hands using dry heat"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Surgical scrubbing targets transient microorganisms for elimination while significantly reducing resident skin flora.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7013-9dcf-de92512351b3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the laboratory experiment evaluating hand hygiene efficacy, what culture medium is used to incubate fingertip impressions?",
+    "options": [
+      "MacConkey agar",
+      "Nutrient agar",
+      "Sabouraud dextrose agar",
+      "Blood agar"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Three nutrient agar plates are used to compare unwashed, soap-washed, and alcohol-treated fingertips.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7014-95c4-81a4d5fffea9",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What are the standard incubation parameters for the agar plates in the hand washing experiment?",
+    "options": [
+      "20°C for 12 hours",
+      "35°C for 24 hours",
+      "56°C for 48 hours",
+      "121°C for 15 minutes"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Plates are incubated at 35°C for 24 hours to observe microbial colony growth.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7015-bfd3-d5b2964b93d3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which laboratory tool is correctly described by its material, sterilization method, and primary function in a microbiology lab?",
+    "options": [
+      "A bacteriological metal loop (wire) is designed for reusability, sterilized by direct flaming, and its main purpose is to transfer and streak microbial cultures",
+      "A sterile cotton swab, pre-sterilized by direct flaming, is ideal for the inoculation of anaerobic bacteria into deep agar tubes",
+      "A plastic Petri dish is typically sterilized by autoclaving and is primarily used for the direct measurement of bacterial growth in liquid media",
+      "A plastic loop, sterilized by hot air oven, is the preferred tool for collecting delicate fungal spores from agar surfaces"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Metal bacteriological loops are sterilized by direct flaming and used for streak inoculation and subculturing.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7016-a257-a284ddaf5b77",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A laboratory technician needs to sterilize a glass Petri-dish and a metal bacteriological loop. Which combination of sterilization methods is correct?",
+    "options": [
+      "Both should be sterilized by Irradiation",
+      "Glass Petri-dish: Hot air oven; Metal loop: Direct flaming",
+      "Glass Petri-dish: Direct flaming; Metal loop: Irradiation",
+      "Glass Petri-dish: Irradiation; Metal loop: Hot air oven"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Glassware like Petri dishes is sterilized by hot air oven (dry heat), and metal loops are sterilized by direct flaming. Plastic Petri dishes are pre-sterilized by gamma irradiation.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7017-993f-9469fd66568a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which statement below correctly describes the atmospheric condition created by The Anaerobic Jar's Gas Generating Kit?",
+    "options": [
+      "It is used to create a vacuum to prevent all gas exchange",
+      "It is used to produce O2",
+      "It is specifically used to elaborate CO2 to create an oxygen-deprived environment",
+      "It generates CO2 to promote aerobic growth"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Anaerobic jars utilize gas-generating envelopes/kits to produce CO2 and hydrogen, creating an oxygen-deprived anaerobic atmosphere.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7018-80cd-4c3034b0d2dd",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Sterilization by the autoclave requires which of the following standard physical parameters?",
+    "options": [
+      "160°C / 15 psi / 2-4 hours",
+      "121°C / 15 psi / 15-30 minutes",
+      "100°C / 60 psi / 1-2 hours",
+      "200°C / 15 psi / 15-30 minutes"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Autoclave sterilization operates by moist heat under pressure at 121°C and 15 psi for 15 to 30 minutes.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-7019-84da-a8e420403984",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following materials CANNOT be efficiently and effectively sterilized using an Autoclave?",
+    "options": [
+      "Aqueous culture media",
+      "Surgical instruments",
+      "Oily medicinal preparations and powders",
+      "Packaged dressing materials"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Moisture-impermeable substances like oils and dry powders cannot be sterilized by steam in an autoclave and require a hot air oven instead.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-701a-a6b7-a250b9fd3eb7",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Sterilization by the hot air oven requires which temperature and time parameters?",
+    "options": [
+      "100°C - 120°C / 15-30 minutes",
+      "121°C / 15 psi / 15-30 minutes",
+      "160°C - 180°C / 2-6 hours",
+      "60°C - 80°C / 2-4 hours"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "Dry heat sterilization in a hot air oven requires 160°C to 180°C for 2 to 6 hours.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-701b-b36e-0b4f63a1663f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which laboratory equipment is specifically designed to maintain cultured microorganisms at a constant required temperature and atmospheric environment?",
+    "options": [
+      "Autoclave",
+      "Hot air oven",
+      "Incubator",
+      "Anaerobic jar"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "An incubator is a temperature-controlled cabinet used to cultivate microorganisms under optimal growth conditions.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ed-1468-701c-9517-437fd681767a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "An API (Analytic Profile Index) strip is best described as:",
+    "options": [
+      "A plastic loop used for streak plating",
+      "A commercial system of dehydrated biochemical tests used to identify bacteria or fungi",
+      "A high-pressure steam sterilization indicator",
+      "A differential stain reagent for capsules"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:05:50.939465+00:00",
+    "explanation": "API strips consist of standardized, dehydrated biochemical micro-tests that identify microbes based on enzymatic and chemical reactions.",
+    "set_id": 262
+  },
+  {
+    "id": "01a231ee-986e-7000-a2b0-0ba07436ab54",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "According to the defined definition, an antibiotic is a chemical substance primarily produced by microorganisms or prepared artificially. Which of the following describes its effect on other microorganisms?",
+    "options": [
+      "To accelerate their growth and mutation",
+      "To kill or to inhibit them at low concentration",
+      "To kill or inhibit their growth at high concentrations only",
+      "To prevent them from developing resistance only"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "An antibiotic is a chemical substance produced by microorganisms or prepared artificially to kill or inhibit other microorganisms at low concentrations.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7001-a67e-3a0f492e2892",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The essential difference between a bactericidal and a bacteriostatic antibiotic lies in their action. A bacteriostatic agent achieves which of the following?",
+    "options": [
+      "It inhibits bacteria without necessarily killing them",
+      "It works antagonistically with the host's immune system",
+      "It kills most types of bacteria",
+      "It is always a narrow spectrum drug"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Bactericidal agents kill bacteria, whereas bacteriostatic agents inhibit bacterial growth.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7002-bb20-07af08e829cf",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A physician chooses an antibiotic that kills only few types of bacteria after the causative organism is definitively identified. This drug would be classified as a:",
+    "options": [
+      "Narrow spectrum antibiotic",
+      "Broad-spectrum antibiotic",
+      "Synergistic drug",
+      "Bacteriostatic agent"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Narrow-spectrum antibiotics kill a few specific types of bacteria, whereas broad-spectrum antibiotics kill most types of bacteria.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7003-b71b-d9b842993de6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In antimicrobial pharmacology, how is drug synergism defined?",
+    "options": [
+      "One drug works better alone than when combined with another",
+      "Two drugs administered together work better than either drug alone",
+      "One drug completely neutralizes the therapeutic effect of the second drug",
+      "Two drugs cause increased toxicity without increasing antibacterial activity"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Synergism means two drugs together work better than one alone, while antagonism means one drug works better than two together.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7004-bf98-952eb7f136fb",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Why is performing an antibiotic sensitivity test considered crucially important in medical practice?",
+    "options": [
+      "To determine the optimal growth temperature for the bacteria",
+      "To generally reduce the cost of treatment for the patient",
+      "To assist in selecting the most effective antibiotic for treating the infection caused by the pathogenic bacteria",
+      "To ensure that all antibiotics available in the laboratory are valid for use"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Antibiotic susceptibility testing is performed to determine which antibiotic will be most successful in treating a bacterial infection in vivo and to determine the proper dosage to avoid patient toxicity.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7005-bb43-49f9ae17b7fa",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following includes the two main categories of methods used for testing antibiotic sensitivity in the laboratory?",
+    "options": [
+      "Simple staining and differential staining methods",
+      "Agar diffusion methods and broth dilution methods",
+      "Direct immunofluorescence and indirect immunofluorescence",
+      "Filtration methods and autoclaving methods"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Testing for antibiotic sensitivity is performed using agar diffusion methods (solid media, e.g., Kirby-Bauer disc diffusion and E-test) and broth dilution methods (liquid media).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7006-846f-b05178b0c740",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which medium is commonly used for antibiotic sensitivity testing by the disc diffusion method?",
+    "options": [
+      "Blood agar",
+      "Chocolate agar",
+      "MacConkey agar",
+      "Mueller-Hinton agar"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Mueller-Hinton agar is the standard special medium used for antibiotic sensitivity testing because it does not interfere with test results and has standard pH and electrolytes.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7007-b38c-ac36c8224734",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the disc diffusion method for antibiotic susceptibility, bacterial sensitivity is evaluated by:",
+    "options": [
+      "Measuring agar thickness only",
+      "Measuring the clear zone of inhibition around the antibiotic disc",
+      "Counting bacterial cells directly under the microscope",
+      "Observing changes in colony color"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Sensitivity is determined by measuring the diameter of the clear zone of inhibition around the disc and comparing it to standardized interpretive tables.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7008-91f1-1646ee7a0d07",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "All of the following statements regarding the disc diffusion method of antibiotic susceptibility testing are correct, EXCEPT:",
+    "options": [
+      "Antibiotic discs are placed separately on the inoculated agar plate",
+      "Measurement of the inhibition zone can be performed from the back of the plate",
+      "Mueller-Hinton agar is used as the standard medium",
+      "Any clear zone around the disc automatically indicates clinical sensitivity"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "A clear zone must be measured and compared against standardized breakpoint charts; not every clear zone automatically indicates sensitivity.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7009-8811-bdbd9f3a092f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The lowest concentration of an antibiotic required to stop visible bacterial growth is defined as the:",
+    "options": [
+      "Minimum Bactericidal Concentration (MBC)",
+      "Minimum Inhibitory Concentration (MIC)",
+      "Breakpoint threshold concentration",
+      "Maximum Tolerated Dose (MTD)"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Minimum Inhibitory Concentration (MIC) is the lowest concentration of an antimicrobial required to inhibit the growth of bacteria.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-700a-84c5-d1685d48286c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which statement correctly differentiates Minimum Inhibitory Concentration (MIC) and Minimum Bactericidal Concentration (MBC)?",
+    "options": [
+      "MIC measures antibiotic toxicity, while MBC measures bacterial growth",
+      "MIC is the concentration that stops growth, while MBC is the concentration required to kill bacteria",
+      "MIC is the concentration that kills bacteria, while MBC is the concentration that only stops growth",
+      "Both MIC and MBC are terms used interchangeably to describe the same concentration value"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "MIC is the lowest concentration that inhibits bacterial growth (turbidity), while MBC is the lowest concentration that kills 99.9% of bacteria (no growth upon subculture).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-700b-b71d-a11a687c0959",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In a tube dilution assay for antibiotic susceptibility, how does an organism's degree of resistance relate to its MIC value?",
+    "options": [
+      "The more resistant the organism, the lower the MIC",
+      "The more resistant the organism, the higher the MIC",
+      "Bacterial resistance has no correlation with MIC values",
+      "Resistant organisms always have an MIC value of zero"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "According to the notes, the more resistant the organism is to an antibiotic, the higher its Minimum Inhibitory Concentration (MIC).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-700c-9106-3d091007f927",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The ability of a microorganism to move by itself and orientate along chemical gradients is known respectively as:",
+    "options": [
+      "Brownian movement and taxis",
+      "Motility and chemotaxis",
+      "Swarming and agglutination",
+      "Diffusion and osmosis"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Motility is the self-propelled movement of an organism, while chemotaxis is the ability to orientate along chemical gradients.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-700d-95a5-336484618946",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How do prokaryotic bacteria achieve active self-propulsion compared to eukaryotic cells?",
+    "options": [
+      "Bacteria move using cilia, while eukaryotes use pseudopods only",
+      "Bacteria move by means of unique propeller-like flagella or special fibrils, whereas eukaryotes use cilia, flagella, or pseudopods",
+      "Bacteria move using amoeboid pseudopods, while eukaryotes use propeller flagella",
+      "Both prokaryotes and eukaryotes use identical microfilaments for motility"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Eukaryotic cells move using cilia, flagella, or pseudopods, while prokaryotes move via propeller-like flagella unique to bacteria or gliding fibrils.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-700e-b375-312ab7308875",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which statement accurately describes the distribution of motility among different bacterial morphological groups?",
+    "options": [
+      "All cocci are highly motile, while bacilli are non-motile",
+      "Almost all spiral bacteria and about half of bacilli are motile, whereas essentially no cocci are motile",
+      "All bacilli and cocci possess polar flagella",
+      "Spiral bacteria are strictly non-motile"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Essentially no cocci are motile, almost all spiral bacteria are motile, and about half of bacilli are motile.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-700f-88d2-6941c642b736",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A bacterium possessing a single polar flagellum at one end of its cell (such as Pseudomonas aeruginosa or Vibrio cholerae) is classified as:",
+    "options": [
+      "Amphitrichous",
+      "Lophotrichous",
+      "Monotrichous",
+      "Peritrichous"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Monotrichous bacteria have a single polar flagellum (e.g., Pseudomonas aeruginosa and Vibrio cholerae).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7010-a63c-e62b42e8d4ef",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Bacteria surrounded by numerous flagella all over their cell surface (such as Salmonella typhi and Proteus species) are categorized as:",
+    "options": [
+      "Monotrichous",
+      "Lophotrichous",
+      "Amphitrichous",
+      "Peritrichous"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Peritrichous arrangement consists of flagella surrounding the entire bacterial body (e.g., Salmonella typhi and Proteus spp.).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7011-b729-afa2f344066a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which flagellar arrangement is characterized by a tuft of flagella located at one pole of the bacterial cell?",
+    "options": [
+      "Monotrichous",
+      "Lophotrichous",
+      "Amphitrichous",
+      "Peritrichous"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Lophotrichous bacteria possess a tuft of flagella at one pole of the cell (e.g., Spirillum spp.).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7012-88f7-9585e166d9d8",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The bacterial movement demonstrated by Staphylococcus aureus under a wet mount microscope is described as:",
+    "options": [
+      "True motility (movement in a consistent direction)",
+      "Movement through semi-solid media",
+      "Brownian movement (not true motility)",
+      "Gliding motility using flagella"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Brownian movement is caused by water molecules colliding with the organism causing irregular vibrating motion; it is not true motility (e.g., S. aureus).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7013-a20d-efeaebf4ba1d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "True bacterial motility is differentiated from Brownian movement because true motility involves:",
+    "options": [
+      "Passive vibration caused by molecular collisions",
+      "Movement of organisms in a consistent direction across the field",
+      "Stationary clustering of cocci in pairs",
+      "Rapid cell lysis under light exposure"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "True motility is defined as active movement in a consistent direction (e.g., E. coli).",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7014-91b4-eb0c09ee2935",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which combination of dyes and chemicals is used in the specialized flagella staining technique to visualize bacterial flagella?",
+    "options": [
+      "Crystal violet and Gram's iodine",
+      "Rosaniline dye, silver nitrate, and ferric tannate",
+      "Malachite green and safranin",
+      "India ink and copper sulfate"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Flagella staining utilizes rosaniline dye along with silver nitrate and ferric tannate to build up the thickness of delicate flagella.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7015-996c-012f340220e5",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "All of the following are recognized laboratory methods used to detect bacterial motility, EXCEPT:",
+    "options": [
+      "Semisolid medium inoculation",
+      "Solid media inoculation",
+      "Macrobroth method",
+      "Hanging drop technique"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Methods to test motility include the hanging drop technique, semi-solid media inoculation, and solid media inoculation. The macrobroth method is used for MIC determination.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7016-bf06-c488ac80ea58",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the hanging drop technique for motility observation, what special slide component is required?",
+    "options": [
+      "A standard flat glass slide without a depression",
+      "A concave depression glass slide and cover slip with petroleum jelly",
+      "A volumetric counting chamber slide",
+      "An automated ELISA microtiter plate"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "The hanging drop method requires a concave depression slide and a cover slip sealed at the corners with petroleum jelly to observe live motile bacteria in a suspended drop.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7017-a6c8-59b02350df99",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which observation in a semi-solid medium (such as SIM medium) MOST strongly indicates a negative motility test?",
+    "options": [
+      "Surface swarming across the entire agar plate",
+      "Growth strictly confined to the stab line",
+      "Diffuse cloudy turbidity throughout the medium",
+      "Rapid bubble formation and color change"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Non-motile bacteria produce growth restricted strictly along the line of inoculation (stab line), while motile bacteria diffuse outward causing turbidity throughout the medium.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231ee-986e-7018-8c7c-4c02b672149b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Concentric ring-like growth spreading across the surface of a solid agar plate due to rapid flagellar migration is known as swarming movement, which is characteristic of:",
+    "options": [
+      "Staphylococcus aureus",
+      "Proteus species",
+      "Escherichia coli",
+      "Streptococcus pyogenes"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:07:30.085814+00:00",
+    "explanation": "Swarming movement on solid media is a characteristic form of motility produced by Proteus species.",
+    "set_id": 263
+  },
+  {
+    "id": "01a231f0-12d8-7000-bba7-0d4fab9e9189",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How is asepsis defined in practical laboratory microbiology?",
+    "options": [
+      "The complete chemical destruction of all bacterial spores on non-porous surfaces",
+      "The set of techniques used to prevent microbial contamination of sterile materials, media, and cultures",
+      "The application of basic dyes to visualize live unattached bacterial cells",
+      "The process of drying bacterial smears at elevated temperatures"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Asepsis refers to the set of techniques used to prevent microbial contamination of sterile materials, media, and cultures.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7001-884c-70e4a7e3d4d1",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A microbial smear is best described as:",
+    "options": [
+      "A thick layer of bacterial culture dried rapidly using a Bunsen burner flame",
+      "A very small amount of microbial growth spread thinly on a clean glass slide and air-dried before staining",
+      "A liquid suspension of bacteria mixed with immersion oil on a slide",
+      "A drop of basic dye applied directly to an unheated bacterial colony"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "A microbial smear is a very small amount of microbial growth spread thinly on a clean glass slide and left to air-dry prior to staining.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7002-a625-85d9554dc28b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the primary purpose of heat-fixing a bacterial smear prior to staining?",
+    "options": [
+      "Kills the bacteria and adheres them firmly to the slide",
+      "Improves the visibility of unattached bacterial colonies",
+      "Prevents airborne contamination during staining",
+      "Creates a more complex differential staining pattern"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Heat fixation kills the organisms, coagulates cell proteins, and adheres the cells firmly to the glass slide.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7003-8843-cec6886bde3a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Heat fixation of a bacterial smear on a slide prior to staining is performed to avoid:",
+    "options": [
+      "Killing bacteria on a slide",
+      "More dyes penetrating the bacterial cell wall",
+      "Cross infection during the staining procedure",
+      "Washing out bacteria during staining and washing steps"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Fixation prevents the bacterial smear from being washed away during subsequent staining and decolorizing steps.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7004-bb3e-fd60a85bf46f",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A bacteriological metal loop (wire) used for aseptic transfer is sterilized by:",
+    "options": [
+      "Autoclaving at 121°C",
+      "Hot air oven at 160°C",
+      "Soaking in 70% alcohol",
+      "Direct flaming until it glows red-hot"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Metal inoculating loops are sterilized by direct flaming in a Bunsen burner flame until the wire glows red-hot.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7005-991c-1e48eacc93f3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "During aseptic transfer of a liquid culture, why is the mouth (rim) of the culture tube flamed before and after inserting the loop?",
+    "options": [
+      "To heat-fix the bacterial cells inside the tube",
+      "To prevent airborne contamination of the pure culture",
+      "To melt the lip of the glass tube for airtight sealing",
+      "To sterilize the liquid broth completely"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Flaming the mouth of the tube creates outward air currents that prevent airborne microorganisms from contaminating the culture.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7006-8078-c9ed8ccc25cb",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "When preparing a bacterial smear from a solid agar culture, what should be placed on the glass slide before transferring the inoculum?",
+    "options": [
+      "A drop of broth medium",
+      "Marker ink",
+      "A loopful of sterile water",
+      "Alcohol solution"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "For solid culture smears, a loopful of sterile water is placed on the slide first to emulsify the bacterial growth.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7007-a215-d9647c9072e0",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "After air-drying a bacterial smear completely at room temperature, what is the correct method of fixation?",
+    "options": [
+      "Placing the slide in a freezer for 10 minutes",
+      "Drawing a circle around the smear with a marker",
+      "Passing the slide 2 to 3 times through a Bunsen burner flame",
+      "Washing the slide with tap water followed by heating"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Fixation is performed by passing the air-dried slide, smear-side up, 2 to 3 times through the Bunsen burner flame.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7008-ae3b-09bd0346617a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In negative staining, only the background is stained while the bacterial cells remain unstained because:",
+    "options": [
+      "The basic stain adheres to the glass slide surface",
+      "The acidic stain has a net positive charge",
+      "The bacterial cell wall and the acidic stain both carry a negative charge",
+      "The bacterial cell wall has a strong positive charge"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "The bacterial cell wall carries a net negative charge, which repels negatively charged (anionic) acidic dyes, leaving cells clear against a dark background.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7009-a6fd-b907250c228c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is NOT applicable to the negative staining technique?",
+    "options": [
+      "Negative charge repulsion",
+      "Basic dye",
+      "Acidic dye",
+      "India ink"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Negative staining utilizes acidic dyes (such as India ink or Nigrosine) rather than positively charged basic dyes.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-700a-bb53-778d97df69e7",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is an acidic dye commonly used in negative staining?",
+    "options": [
+      "Copper sulfate",
+      "Safranin",
+      "Crystal violet",
+      "Nigrosine"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Nigrosine and India ink are anionic acidic dyes used to stain the background in negative staining.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-700b-9dd7-b0a8c61ef353",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In microbiology, bacterial cells and viruses are typically measured using which metric scale units, respectively?",
+    "options": [
+      "Millimeters (mm) and micrometers (µm)",
+      "Micrometers (µm) and nanometers (nm)",
+      "Nanometers (nm) and picometers (pm)",
+      "Centimeters (cm) and millimeters (mm)"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Bacteria are measured in micrometers (µm = 10⁻⁶ m), whereas viruses are measured in nanometers (nm = 10⁻⁹ m).",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-700c-bfad-3811a9ac7034",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the primary feature that distinguishes a simple staining procedure from a differential staining procedure?",
+    "options": [
+      "Simple stains determine bacterial size, while differential stains determine motility",
+      "Simple stains use a single dye to reveal cell shape and arrangement, while differential stains use contrasting dyes to separate bacterial groups or structures",
+      "Simple stains require overnight incubation, while differential stains are performed immediately",
+      "Simple stains color the background, while differential stains color only the cell wall"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "A simple stain uses one dye to show cellular morphology and arrangement, whereas a differential stain uses two contrasting dyes to distinguish bacterial groups or structures.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-700d-aa94-983f564951cc",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following staining procedures is classified as a differential stain?",
+    "options": [
+      "Simple methylene blue stain",
+      "Gram stain",
+      "Negative stain with India ink",
+      "Simple crystal violet stain"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Gram staining is a differential stain that separates bacteria into Gram-positive and Gram-negative groups based on cell wall properties.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-700e-9955-0780904d2758",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The primary function of a decolorizing agent (such as alcohol or acetone) in differential staining is to:",
+    "options": [
+      "Stain all bacterial cells initially",
+      "Remove the primary stain from certain cell types while leaving others stained",
+      "Act as a mordant that binds dye inside the cytoplasm",
+      "Counterstain colorless bacterial cells red"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "A decolorizer selectively removes stain from certain cell types (like Gram-negative cells) based on structural differences.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-700f-b73d-3929049fc007",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In differential staining procedures, what is the specific role of a mordant?",
+    "options": [
+      "It acts as the primary basic stain",
+      "It acts as the secondary counterstain",
+      "It combines with a dye to form a larger complex, trapping the dye inside the cell",
+      "It washes away excess dye from the slide surface"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "A mordant (such as iodine in Gram stain) combines with a dye to form an insoluble complex that is trapped within the cell.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7010-aa2a-5abbf211cc4c",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The acid-fast stain is a specialized differential staining technique designed for bacterial species whose cell walls contain high amounts of:",
+    "options": [
+      "Teichoic acid",
+      "Mycolic acid",
+      "Dipicolinic acid",
+      "Peptidoglycan only"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Acid-fast organisms (like Mycobacterium) contain high levels of mycolic acid in their cell walls, making them resistant to decolorization by acid-alcohol.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7011-aada-0b459f723d64",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The primary objective of applying strict aseptic techniques in the laboratory is to cultivate and maintain a:",
+    "options": [
+      "Mixed culture containing multiple saprophytic species",
+      "Pure culture containing only one single species of microorganism",
+      "Culture medium with acidic pH balance",
+      "Smear with thick multi-layered bacterial growth"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "A pure culture containing only one species of microorganism is the fundamental goal of aseptic technique.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7012-b75c-512ed6adf060",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "During the simple staining procedure, after gently washing excess basic dye off the slide with water, how should the slide be dried?",
+    "options": [
+      "Rubbed vigorously with a paper towel",
+      "Heated directly over a Bunsen burner flame until dry",
+      "Blotted gently with bibulous (absorbing) paper without rubbing",
+      "Blown dry using a compressed air hose"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Slides should be gently blotted dry with bibulous paper without rubbing to prevent wiping off the bacterial cells.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7013-9500-51dedddbde13",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What would most likely happen if immersion oil is NOT used when examining a bacterial smear with the 100x objective lens?",
+    "options": [
+      "The image will appear brighter and more magnified",
+      "The slide will become dehydrated during observation",
+      "The bacteria will not retain the stain",
+      "The resolution will decrease, resulting in a blurry image"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Immersion oil has a refractive index close to glass, preventing light scattering and maintaining high resolution under 100x magnification.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7014-9db9-534b3bbbebd3",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "When examining a stained bacterial smear under a compound light microscope, what is the correct recommended sequence of objective lenses?",
+    "options": [
+      "100x → 40x → 10x",
+      "40x → 100x → 10x",
+      "10x → 40x → 100x",
+      "100x directly without using lower objectives"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Microscopists should view specimens sequentially starting from low power (10x), moving to high dry (40x), and finishing with oil immersion (100x).",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7015-a65e-d6c073eda257",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Cocci arranged in regular cuboidal packets of eight are referred to as:",
+    "options": [
+      "Sarcinae",
+      "Staphylococci",
+      "Streptococci",
+      "Diplococci"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Sarcinae refers to spherical bacterial cells arranged in cuboidal packets of eight (or tetrads/cubes).",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7016-a6c7-d16610f5b8fa",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "When rod-shaped bacteria (bacilli) appear arranged in pairs under the microscope, they are classified as:",
+    "options": [
+      "Diplobacilli",
+      "Streptobacilli",
+      "Coccobacilli",
+      "Diplococci"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Diplobacilli are rod-shaped bacteria that remain attached in pairs after division.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7017-95f7-8b8173b36633",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Under microscopic examination, Staphylococcus aureus is characterized by which cellular morphology and arrangement?",
+    "options": [
+      "Rod-shaped cells arranged in long chains",
+      "Spherical cells arranged in grape-like clusters",
+      "Comma-shaped cells arranged singly",
+      "Flexible spiral cells arranged in pairs"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Staphylococcus aureus exhibits spherical (coccus) morphology arranged in grape-like clusters.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7018-91fa-de0ad3455176",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is a mandatory laboratory safety rule required before leaving the microbiology laboratory?",
+    "options": [
+      "Sterilizing the microscope stage with an autoclave",
+      "Washing hands thoroughly with soap and water",
+      "Heating the immersion oil drop over a open flame",
+      "Discarding unused slides in standard trash bins"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Hands must be washed thoroughly with soap and water before leaving the laboratory to prevent self-contamination.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f0-12d8-7019-9140-485dfb1bef3b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How should contaminated glass slides and used culture glassware be handled after completing a microbiology laboratory procedure?",
+    "options": [
+      "Discarded directly into open room wastebaskets",
+      "Immersed in a disinfectant solution before washing or discarding",
+      "Wiped dry with paper towels and stored in drawers",
+      "Flame-sterilized until completely melted"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:09:06.928215+00:00",
+    "explanation": "Contaminated slides and glassware must be immersed in a disinfectant solution prior to cleaning or disposal to ensure biohazard safety.",
+    "set_id": 264
+  },
+  {
+    "id": "01a231f1-efed-7000-bf4d-39d9db88f6e0",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Bacteria are naturally translucent under a light microscope. Why is staining necessary before microscopic examination?",
+    "options": [
+      "To increase the physical size of the bacterial cells",
+      "To make translucent bacterial cells visible under the microscope",
+      "To destroy bacterial cell walls for better resolution",
+      "To alter the temperature of the specimen slide"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Staining makes translucent bacteria visible under a light microscope.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7001-80be-6dfd92ff9d21",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In 1884, Hans Christian Gram developed the Gram staining method after discovering that:",
+    "options": [
+      "All bacterial cells permanently retain primary dyes",
+      "Some bacterial cells lost their color when excess stain was washed off",
+      "Heat-fixing changes the color of bacterial cell walls",
+      "Bacteria convert safranin into crystal violet"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "In 1884, Hans Christian Gram discovered that certain bacterial cells lost their color when excess stain was washed off.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7002-8c58-d3651b02c560",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The Gram's stain is classified as a differential stain because it:",
+    "options": [
+      "Is always the last step in any staining procedure",
+      "Uses a single stain to color all bacteria",
+      "Makes translucent bacteria visible",
+      "Distinguishes between bacteria based on their cell wall structure"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Gram stain is a differential stain that distinguishes between Gram-positive and Gram-negative bacteria based on cell wall structure.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7003-8ce1-365276126d31",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The principle of the Gram staining procedure relies primarily on the chemical reaction with which component of the bacterial cell wall?",
+    "options": [
+      "Chitin",
+      "Peptidoglycan",
+      "Cellulose",
+      "Cholesterol"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "The Gram stain procedure is based on the reaction with peptidoglycan in bacterial cell walls.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7004-9949-a592d801fe18",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In diagnostic clinical microbiology, the Gram stain is characterized as:",
+    "options": [
+      "A secondary test used only for viral isolation",
+      "The most commonly used bacterial staining technique and almost always the first step in identification",
+      "An obsolete method replaced entirely by fluorescent dyes",
+      "A procedure used exclusively to measure bacterial motility"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Gram stain is the most commonly used bacterial staining technique and almost always the first step in bacterial identification.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7005-bb62-a022a46795fd",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following staining methods is classified alongside Gram stain as a differential stain?",
+    "options": [
+      "Simple methylene blue stain",
+      "Acid-fast stain (Ziehl-Neelsen stain)",
+      "Negative stain with India ink",
+      "Simple crystal violet stain"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Differential stains mentioned in the source include Gram stain and Acid-fast stain (Ziehl-Neelsen stain).",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7006-bb84-fe93fb8792c5",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "A differential staining procedure typically requires the sequential application of at least how many chemical reagents?",
+    "options": [
+      "1 chemical reagent",
+      "2 chemical reagents",
+      "3 chemical reagents",
+      "5 chemical reagents"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Differential staining requires the use of at least 3 chemical reagents (primary stain, decolorizing agent, counterstain).",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7007-a284-dc2e4cdd1808",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In a differential staining technique, what is the specific function of the primary stain?",
+    "options": [
+      "To stain washed out areas only",
+      "To stain all the cells initially",
+      "To dissolve cell wall lipids",
+      "To act as a chemical decolorizer"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "The primary stain stains all the cells initially.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7008-a245-540cf6d47e29",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The primary function of the decolorizing agent in Gram stain is to:",
+    "options": [
+      "Stain all cells initially",
+      "Remove the primary stain from Gram-negative cells",
+      "Stain the colorless cells",
+      "Fix the dye inside all cells"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "The decolorizing agent removes the primary stain from Gram-negative cells while leaving Gram-positive cells stained.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7009-a648-b7f6d0234cd2",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In differential staining, if the primary stain is NOT washed out during the decolorizing step, what happens when the counterstain is applied?",
+    "options": [
+      "The counterstain replaces the primary stain completely",
+      "The counterstain cannot be absorbed and the cell holds the primary stain",
+      "The cell turns completely colorless",
+      "The cell wall dissolves immediately"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "If the primary stain is not washed out, the counterstain cannot be absorbed, and the cell holds the primary stain.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-700a-95d9-2d64988f3209",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the correct sequence of reagents in the Gram stain procedure?",
+    "options": [
+      "Crystal Violet - Alcohol - Iodine - Safranin",
+      "Crystal Violet - Iodine - Alcohol - Safranin",
+      "Safranin - Crystal Violet - Iodine - Alcohol",
+      "Iodine - Crystal Violet - Alcohol - Safranin"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "The correct order of reagents is primary stain (Crystal Violet), mordant (Iodine), decolorizer (Alcohol), and counterstain (Safranin).",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-700b-8c60-d0dfb15643ca",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the initial step in preparing a bacterial culture slide for the Gram stain procedure?",
+    "options": [
+      "Flooding the slide with safranin",
+      "Decolorizing with ethyl alcohol",
+      "Preparing a heat-fixed smear of the culture",
+      "Washing the slide with Gram's iodine"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "The first step in the procedure is to prepare a heat-fixed smear of the culture.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-700c-bf61-d181d56652e7",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the Gram stain procedure, what is the primary stain applied first to the heat-fixed smear?",
+    "options": [
+      "Safranin",
+      "Gram's iodine",
+      "Crystal violet",
+      "Carbol fuchsin"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Crystal violet is the primary stain applied first to the smear (for 30 seconds to 2 minutes).",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-700d-84fa-2840a50e2a3d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The mordant used in the Gram stain technique to fix the dye is:",
+    "options": [
+      "Methylene blue",
+      "Gram's iodine",
+      "Crystal violet",
+      "Safranin"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Gram's iodine acts as the mordant that fixes the primary dye inside the cell cytoplasm.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-700e-998f-bc757ebe4e06",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The decolorizing agent used in Gram's stain is typically:",
+    "options": [
+      "Acid-alcohol",
+      "Safranin",
+      "Water",
+      "Alcohol or Acetone"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Alcohol or acetone is used as the decolorizing agent in the Gram stain technique.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-700f-a6e7-685484ef9eb4",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In Gram stain, ethyl alcohol used as a decolorizing agent is typically applied at what concentration?",
+    "options": [
+      "95%",
+      "100%",
+      "50%",
+      "10%"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Ethyl alcohol at a concentration of 95% is used as the decolorizing agent in Gram staining.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7010-ae99-c1ef75cd4588",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How long should alcohol be applied to the slide during the decolorization step of the Gram stain?",
+    "options": [
+      "5 to 10 minutes",
+      "10 to 20 seconds or until the excess alcohol flowing off the slide is colorless",
+      "1 to 2 hours",
+      "30 seconds to 2 minutes continuously"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Decolorization with alcohol is performed for 10-20 seconds or until the excess flowing alcohol is colorless.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7011-9558-89a710feb6b8",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "The counterstain in Gram staining technique is:",
+    "options": [
+      "Crystal violet",
+      "Safranin",
+      "Iodine",
+      "Methylene blue"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Safranin serves as the counterstain to color the decolorized Gram-negative cells pink/red.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7012-a21a-8662ff98741e",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "After completing the final wash step following safranin application in the Gram stain protocol, how should the slide be dried?",
+    "options": [
+      "Flame-dried directly over a Bunsen burner flame",
+      "Blotted dry with paper",
+      "Heated in a hot air oven at 160°C",
+      "Dried with an alcohol spray"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "After washing off excess safranin, the slide is blotted dry with paper.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7013-aad7-289bfa457ed2",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "During microscopic examination of a completed Gram-stained slide, which parameters should be recorded?",
+    "options": [
+      "Organism size, color, morphology, and culture identification",
+      "Flagellar movement speed and gas production",
+      "DNA molecular weight and protein concentration",
+      "Agar gel thickness and pH level"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Microscope examination includes recording the organism's size, color, morphology, and culture identification.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7014-88c8-f1f74df202dd",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Under microscopic observation, Gram-positive bacteria and Gram-negative bacteria appear as which colors, respectively?",
+    "options": [
+      "Pink and Purple",
+      "Purple and Pink",
+      "Green and Red",
+      "Yellow and Blue"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Gram-positive bacteria retain crystal violet and appear purple, while Gram-negative bacteria take up safranin and appear pink.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7015-8c67-6a0505a54f78",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following is NOT a standard reagent used in the Gram's stain procedure?",
+    "options": [
+      "Ethanol",
+      "Iodine",
+      "Crystal Violet",
+      "Carbol Fuchsin"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Carbol fuchsin is used in Ziehl-Neelsen acid-fast staining, not in standard Gram staining.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7016-959c-1e23b52d5a44",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "One is NOT matching correctly to Gram stain:",
+    "options": [
+      "Determine the shape and arrangement of bacteria",
+      "Distinguish between Gram +ve and Gram -ve bacteria",
+      "All bacteria respond to Gram stain",
+      "Steaming is not applied during staining steps"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Not all bacteria respond to Gram stain (e.g., wall-less bacteria like Mycoplasma or atypical cell walls like Mycobacterium).",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7017-a629-9590fb469993",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following explains why Gram-negative bacteria lose the crystal violet-iodine complex during decolorization?",
+    "options": [
+      "Safranin actively displaces crystal violet from their cell walls",
+      "Their outer membrane is disrupted by alcohol, allowing the complex to wash out",
+      "Their cell walls have a thick peptidoglycan layer that traps the complex",
+      "They lack teichoic acids needed to bind crystal violet"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Alcohol dissolves the outer lipid membrane of Gram-negative bacteria and increases porosity, allowing the CV-I complex to leak out.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f1-efed-7018-95e8-33e47412c2c1",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What is the primary purpose that distinguishes a Simple staining procedure (like using methylene blue) from a differential staining procedure (like the Gram's stain)?",
+    "options": [
+      "Simple stains only determine the presence of bacteria, while differential stains help determine the bacterial size",
+      "Simple stains reveal the morphological shape and arrangement of cells, while differential stains reveal differences in cell wall structure by reacting differently to the components",
+      "Simple stains require an overnight culture to work effectively, while differential stains can be performed on fresh cultures",
+      "Simple stains are used to color both the bacterial cell and the background, while differential stains only color the cell wall"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:11:09.058294+00:00",
+    "explanation": "Simple stains use a single dye to show cell morphology and arrangement, whereas differential stains react differently with cell wall structures to differentiate bacterial groups.",
+    "set_id": 265
+  },
+  {
+    "id": "01a231f4-20e8-7000-8800-9e5db62f2f9d",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which stain is commonly used in the negative staining technique?",
+    "options": [
+      "India ink",
+      "Crystal violet",
+      "Safranin",
+      "Malachite green"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Negative staining requires an acidic stain such as India ink or Nigrosine.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7001-bb2c-289c6507dab9",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In negative staining, only the background is stained, because:",
+    "options": [
+      "The basic stain adheres to the glass slide",
+      "The acidic stain has a positive charge",
+      "The bacterial cell wall and the acidic stain both have a negative charge",
+      "The bacterial cell wall has a positive charge"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Both the bacterial cell wall and the acidic chromogen carry negative charges, causing electrostatic repulsion that leaves cells clear against a dark background.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7002-9543-40383bae1a2a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In negative staining, the resulting preparation shows:",
+    "options": [
+      "Unstained cells against a clear background",
+      "Stained cells against a stained background",
+      "Stained cells against a clear background",
+      "Unstained cells against a stained background"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Negative staining results in unstained, clear bacterial cells visible against a darkly stained background field.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7003-84f1-b852816283fb",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Where is the bacterial capsule synthesized and where does it reside?",
+    "options": [
+      "Synthesized in the cell wall and secreted into the nucleus",
+      "Synthesized in the cytoplasm and secreted outside the cell wall",
+      "Synthesized in flagella and stored inside endospores",
+      "Synthesized in outer membrane and kept in periplasm"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Capsule is synthesized in the cytoplasm and secreted to the outside of the cell where it surrounds the bacterium.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7004-9d89-70b0d6b379de",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Most bacterial capsules are chemically composed primarily of a layer of:",
+    "options": [
+      "Peptidoglycan",
+      "Polysaccharide",
+      "Phospholipid",
+      "Nucleic acid"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Most capsulated bacteria have a capsule made up of a polysaccharide layer, though some consist of polypeptide or glycoprotein.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7005-bba3-55bbb3b78b6a",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "How does a bacterial capsule differ from a slime layer?",
+    "options": [
+      "Capsule is thin and easily washed off, while slime layer is rigid",
+      "Capsule is a thick, detectable, discrete layer outside the cell wall",
+      "Slime layer is non-viscous and stored in cytoplasm",
+      "Slime layer surrounds endospores exclusively"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "The capsule differs from the slime layer in that it is a thick, detectable, discrete layer outside the cell wall.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7006-9152-8938905cfa20",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Bacterial capsules contribute to pathogenicity primarily by protecting bacteria against:",
+    "options": [
+      "High osmotic pressure",
+      "Phagocytic action of leukocytes",
+      "Dry heat sterilization",
+      "Ultraviolet radiation"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Capsules protect pathogenic bacteria from the phagocytic action of leukocytes, allowing them to invade host tissues.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7007-aa9f-46de7be26ec4",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Why do bacterial capsules appear as clear halos around cells in negative-basic combination staining?",
+    "options": [
+      "Capsules melt during heat fixation",
+      "Capsules are non-ionic and do not adhere to acidic or basic stains",
+      "Capsules absorb crystal violet and turn colorless",
+      "Capsules are washed away by alcohol"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Bacterial capsules are non-ionic, so neither acidic nor basic stains adhere to their surfaces, leaving them as clear halos.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7008-9571-f66175901a28",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "What critical component is notably absent from the capsule staining procedure?",
+    "options": [
+      "A mordant",
+      "A counterstain",
+      "A decolorizing agent",
+      "A primary stain"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "There is no mordant used in the capsule staining procedure.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7009-b324-53af93b3d289",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the Anthony's capsule stain method, what is the role of the 20% copper sulfate solution?",
+    "options": [
+      "It acts as the mordant",
+      "It is used to heat fix the smear",
+      "It acts as the primary stain",
+      "It acts as both the decolorizing agent and counterstain"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "A 20% copper sulfate solution serves a dual role as both the decolorizing agent and counterstain in Anthony's method.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-700a-b71b-737c38a43a4b",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Following Anthony's capsule stain procedure, how does the capsule appear under the microscope?",
+    "options": [
+      "Dark purple halo around a colorless cell",
+      "Bright red ellipse inside a green cell",
+      "Faint blue halo around a purple cell",
+      "Black circle around a pink cell"
+    ],
+    "correct_index": 2,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Under Anthony's method, the capsule appears as a faint blue halo surrounding a purple bacterial cell.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-700b-8c79-eda0c93449a6",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Why are heat fixation and rinsing with water avoided during capsule staining procedures?",
+    "options": [
+      "Heat and water dislodge or destroy delicate bacterial capsules",
+      "Heat causes crystal violet to evaporate rapidly",
+      "Water neutralizes the charge of basic dyes",
+      "Water converts copper sulfate into toxic gas"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Heat fixing and rinsing with water are avoided because heat and water may dislodge or disorganize capsules from bacteria.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-700c-bb21-e122ba264780",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which of the following bacterial species is a well-known example of a capsulated microorganism?",
+    "options": [
+      "Klebsiella pneumoniae",
+      "Mycoplasma pneumoniae",
+      "Vibrio cholerae",
+      "Treponema pallidum"
+    ],
+    "correct_index": 0,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Klebsiella pneumoniae and Enterobacter aerogenes are classic examples of capsulated bacterial species.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-700d-8ca7-a157279bfec1",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Endospores are metabolically inactive dormant structures produced during environmental stress by which bacterial genera?",
+    "options": [
+      "Escherichia and Salmonella",
+      "Bacillus and Clostridium",
+      "Staphylococcus and Streptococcus",
+      "Pseudomonas and Neisseria"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Endospores are metabolically inactive dormant structures produced by bacteria such as Bacillus species and Clostridium species during nutrient stress.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-700e-8479-924ab2349a04",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "An endospore located between the middle and the end of a vegetative bacterial cell is classified as:",
+    "options": [
+      "Central",
+      "Sub-terminal",
+      "Terminal",
+      "Free spore"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Sub-terminal endospores are positioned between the middle and the end of the vegetative cell.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-700f-aa41-779473c55c02",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In the Schaeffer-Fulton spore staining method, what is the primary stain used to color endospores?",
+    "options": [
+      "Carbol fuchsin",
+      "Malachite green",
+      "Crystal violet",
+      "Methylene blue"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Malachite green is the primary stain used to penetrate and stain resistant endospores.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7010-91eb-8a39e0c9ea11",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Why heat is necessary in spore stain?",
+    "options": [
+      "To destruct vegetative bacterial cell",
+      "To activate formation of bacterial spores",
+      "To stain vegetative bacterial cell",
+      "To allow penetration of malachite green into the endospore"
+    ],
+    "correct_index": 3,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Heating forces the primary dye malachite green into the resistant spore wall, acting as a physical mordant.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7011-8c09-6b923c5e5636",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Why is water sufficient as a decolorizing agent in the spore staining procedure?",
+    "options": [
+      "Water dissolves peptidoglycan instantly",
+      "Malachite green is water-soluble and binds weakly to the cell wall, rinsing easily out of vegetative cells",
+      "Water acts as an acid decolorizer",
+      "Malachite green forms an insoluble complex with water"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Malachite green is water-soluble and binds weakly to vegetative cell walls, rinsing out easily with water while remaining trapped inside spores.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7012-8067-c51fe8ec8def",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "In spore staining, after applying malachite green and heat but before decolorization, what is the appearance of the vegetative cells and spores?",
+    "options": [
+      "Vegetative cells are colorless, spores are green",
+      "Both vegetative cells and spores appear green",
+      "Vegetative cells are pink, spores are green",
+      "Vegetative cells are green, spores are colorless"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Before water decolorization, both vegetative cells and endospores retain malachite green and appear green.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7013-88f5-2a26b2ba5c31",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Which counterstain is applied in the spore stain technique to color the decolorized vegetative cells?",
+    "options": [
+      "Methylene blue",
+      "Safranin",
+      "Crystal violet",
+      "Iodine"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Safranin is the counterstain added to color the decolorized vegetative cells pink/red.",
+    "set_id": 266
+  },
+  {
+    "id": "01a231f4-20e8-7014-a697-45927a5acc47",
+    "category_id": "a6562c65-a62d-4b0c-a062-727cee2e3a96",
+    "question_text": "Upon microscopic observation of a completed Schaeffer-Fulton spore stain, vegetative cells and endospores appear as which colors, respectively?",
+    "options": [
+      "Green and Pink/Red",
+      "Pink/Red and Green",
+      "Purple and Faint Blue",
+      "Colorless and Black"
+    ],
+    "correct_index": 1,
+    "created_at": "2026-12-01T14:13:32.680758+00:00",
+    "explanation": "Vegetative cells appear pink/red (safranin color), while endospores and free spores appear as green ellipses.",
+    "set_id": 266
+  },
+  {
     "id": "01aecb5d-5aac-4996-8df7-b58d2a46ae0a",
     "category_id": "893d1735-3f99-4ece-bf86-f9caede5f2c4",
     "question_text": "How are nucleotides mainly present in foods?",
